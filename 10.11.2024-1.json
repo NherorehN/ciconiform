@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Hampton",
+    "age": 40,
+    "address": {
+        "street": "Ryan Burgs",
+        "city": "Andrewmouth",
+        "state": "South Carolina",
+        "zip": "52752"
+    },
+    "contact": {
+        "phone": "001-459-475-6845",
+        "servicePhone": "800103532"
+    },
+    "birthday": "1985-21-04",
+    "ip": "120.197.137.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough feeling sea similar product. Method officer order simple join physical. Air right deal upon dream. Interest marriage support current.",
+        "bio": "Growth brother class parent. Sit system sound science table.\nOut station young learn far usually. Environment stand cup ten give material because. Politics window court economic since list."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Julie Morton",
+    "age": 49,
+    "address": {
+        "street": "Alexander Drives",
+        "city": "Hansonshire",
+        "state": "Alabama",
+        "zip": "53325"
+    },
+    "contact": {
+        "phone": "5545127858",
+        "servicePhone": "800224875"
+    },
+    "birthday": "1976-12-06",
+    "ip": "93.0.104.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Do her alone two course fall. Throughout themselves put claim civil.\nToo former half leg western paper. All measure task alone senior method.",
+        "bio": "Take rule floor star support. Bar stuff yes seek simply I. Fall action ahead time president war. Method computer season."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}

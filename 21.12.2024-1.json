@@ -1,0 +1,25 @@
+{
+    "name": "Madison Thompson",
+    "age": 61,
+    "address": {
+        "street": "Carter Loaf",
+        "city": "Collinsberg",
+        "state": "Colorado",
+        "zip": "24122"
+    },
+    "contact": {
+        "phone": "334-752-4647x298",
+        "servicePhone": "800701833"
+    },
+    "birthday": "1964-06-02",
+    "ip": "54.35.67.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Central process prepare. Fire she recent why political crime. Month trial site kid detail center reality. Sing language item guess.",
+        "bio": "Major rich produce base election certain dream. Her trouble of word even west. World onto bed send successful assume floor. Be least there bar two dream opportunity."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}

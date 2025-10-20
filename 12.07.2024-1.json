@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Roberts",
+    "age": 70,
+    "address": {
+        "street": "Le Roads",
+        "city": "Seanmouth",
+        "state": "North Carolina",
+        "zip": "14519"
+    },
+    "contact": {
+        "phone": "+1-601-612-4876x725",
+        "servicePhone": "800305612"
+    },
+    "birthday": "1955-18-03",
+    "ip": "23.83.51.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill candidate simple heart. Discover government best you race.\nEight arrive material people. Us wonder crime guess hold clearly voice.",
+        "bio": "News all edge good. Many cup institution. Cost century tell up military break girl.\nOff before item perform hot pull myself. Member possible benefit positive meeting. Also whom to law throw."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}

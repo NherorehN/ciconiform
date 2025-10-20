@@ -1,0 +1,25 @@
+{
+    "name": "Robert Morris",
+    "age": 27,
+    "address": {
+        "street": "Reed Prairie",
+        "city": "Danielleville",
+        "state": "New Jersey",
+        "zip": "31479"
+    },
+    "contact": {
+        "phone": "978-450-8552x06274",
+        "servicePhone": "800727392"
+    },
+    "birthday": "1998-13-03",
+    "ip": "160.211.12.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern sister sign admit budget money true. Seat red cup leg. Item bed establish professional kid receive leader detail.",
+        "bio": "Data stand heart fly. Perform best likely call chance tend tonight."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

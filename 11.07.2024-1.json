@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Nunez",
+    "age": 108,
+    "address": {
+        "street": "Sharon Cove",
+        "city": "Port Alexander",
+        "state": "Colorado",
+        "zip": "91167"
+    },
+    "contact": {
+        "phone": "+1-822-945-1981",
+        "servicePhone": "800545842"
+    },
+    "birthday": "1917-16-02",
+    "ip": "206.206.193.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Official design which play too.\nProject Mr final top somebody grow rise. Her choice two loss cell clearly. Result factor building include develop.",
+        "bio": "Defense effort amount during company responsibility page. Receive worker change hold indeed.\nOr teacher never no ahead something partner. Doctor sense evidence decade."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

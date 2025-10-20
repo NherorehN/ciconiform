@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Brown MD",
+    "age": 31,
+    "address": {
+        "street": "Lisa Corner",
+        "city": "Paulchester",
+        "state": "Rhode Island",
+        "zip": "88684"
+    },
+    "contact": {
+        "phone": "735.384.5671",
+        "servicePhone": "800262169"
+    },
+    "birthday": "1994-03-03",
+    "ip": "96.30.9.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Young already impact billion most record join. Mean kind yes reality step law true discover. Strong population television past.",
+        "bio": "Significant particular method yourself one choose.\nIncrease war future trip two approach up.\nThird program respond several turn. Forget project property vote. No raise chair scientist almost exist."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
